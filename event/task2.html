@@ -1,0 +1,80 @@
+
+<html>
+<head>
+<title>Form Validation</title>
+
+<script>
+function demo()
+{
+    var a = document.getElementById("t1").value;
+    var b = document.getElementById("t2").value;
+    var c = document.getElementById("t3").value;
+
+    if(a == "")
+    {
+        alert("Enter your name");
+        return false;
+    }
+    else if(b == "")
+    {
+        alert("Enter your email");
+        return false;
+    }
+    else if(c == "")
+    {
+        alert("Enter your password");
+        return false;
+    }
+    else
+    {
+        alert("Form Submitted Successfully");
+        return false;
+    }
+}
+
+function show()
+{
+    var a = document.getElementById("t3");
+
+    if(a.type == "password")
+    {
+        a.type = "text";
+    }
+    else
+    {
+        a.type = "password";
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<center>
+<h1>Form Validation</h1>
+<hr>
+
+<form onsubmit="return demo()">
+
+Name:
+<input type="text" id="t1">
+<br><br>
+
+Email:
+<input type="text" id="t2">
+<br><br>
+
+Password:
+<input type="password" id="t3">
+
+<button type="button" onclick="show()">Show/Hide</button>
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+</center>
+
+</body>
+</html>

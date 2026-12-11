@@ -1,0 +1,43 @@
+<script>
+    function smallest3_1() {
+  let a = 10,
+    b = 30,
+    c = 20,
+    min = a;
+  if (b < min) min = b;
+  if (c < min) min = c;
+  console.log("Smallest:", min);
+}
+smallest3_1();
+
+function smallest3_2(a, b, c) {
+  let min = a;
+  if (b < min) min = b;
+  if (c < min) min = c;
+  console.log("Smallest:", min);
+}
+smallest3_2(10, 30, 20);
+
+function smallest3_3() {
+  let a = 10,
+    b = 30,
+    c = 20,
+    min = a;
+  if (b < min) min = b;
+  if (c < min) min = c;
+  return min;
+}
+console.log("Smallest:", smallest3_3());
+
+function smallest3_4(a, b, c) {
+  let min = a;
+  if (b < min) min = b;
+  if (c < min) min = c;
+  return min;
+}
+console.log("Smallest:", smallest3_4(10, 30, 20));
+
+const smallest3_5 = (a, b, c) => Math.min(a, b, c);
+console.log("Smallest:", smallest3_5(10, 30, 20));
+
+</script>

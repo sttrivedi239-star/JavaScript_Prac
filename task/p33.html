@@ -1,0 +1,30 @@
+<script>
+    function avg1() {
+  let a = 10,
+    b = 20,
+    c = 30;
+  console.log("Average:", (a + b + c) / 3);
+}
+avg1();
+
+function avg2(a, b, c) {
+  console.log("Average:", (a + b + c) / 3);
+}
+avg2(10, 20, 30);
+
+function avg3() {
+  let a = 10,
+    b = 20,
+    c = 30;
+  return (a + b + c) / 3;
+}
+console.log("Average:", avg3());
+
+function avg4(a, b, c) {
+  return (a + b + c) / 3;
+}
+console.log("Average:", avg4(10, 20, 30));
+
+const avg5 = (a, b, c) => (a + b + c) / 3;
+console.log("Average:", avg5(10, 20, 30));
+</script>

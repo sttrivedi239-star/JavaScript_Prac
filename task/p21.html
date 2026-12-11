@@ -1,0 +1,28 @@
+<script>
+    function leap1() {
+  let y = 2024;
+  if ((y % 4 === 0 && y % 100 !== 0) || y % 400 === 0) console.log(y, "is Leap Year");
+  else console.log(y, "is Not Leap Year");
+}
+leap1();
+
+function leap2(y) {
+  if ((y % 4 === 0 && y % 100 !== 0) || y % 400 === 0) console.log(y, "is Leap Year");
+  else console.log(y, "is Not Leap Year");
+}
+leap2(2023);
+
+function leap3() {
+  let y = 2024;
+  return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+}
+console.log(leap3() ? "Leap Year" : "Not Leap Year");
+
+function leap4(y) {
+  return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+}
+console.log(leap4(1900) ? "Leap Year" : "Not Leap Year");
+
+const leap5 = (y) => (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+console.log(leap5(2000) ? "Leap Year" : "Not Leap Year");
+</script>

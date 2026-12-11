@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+    function loadDistrict(){
+        let state=document.getElementById("state").value;
+
+        let districts={
+            UP:["Lucknow","Banars","Kanpur","Sultanpur","Varansi"],
+            MP:["Bohpal","Indore","jabalpur","Gwalior"],
+            Bihar:["ptana","Gaya","Sivan","Chappara"],
+            Delhi:["New Delhi","North","South Delhi"]
+        };
+        let district=document.getElementById("district");
+        district.innerHTML='<optin value="">Slect District</option>';
+            if(districts[state]){
+                districts[state].forEach(function(name)
+            {
+                let option=document.createElement("Option");
+                option.text=name;
+                option.value=name;
+                district.appendChild(option);
+            }
+            )
+            }
+    }
+</script>
+
+   
+</head>
+<body>
+
+    <center>
+<h1>select state and district</h1>
+
+    </center>
+    <hr>
+    <label>Select State : </label>
+    <select  id="state"  onchange="loadDistrict()">
+        <option value="">Select state :</option>
+        <option value="UP">Uttar Pradesh</option>
+        <option value="MP">Madhya Pradesh</option>
+        <option value="Bihar">Bihar</option>
+        <option value="Delhi">Delhi</option>
+    </select>
+<br>
+<label >Select District :</label>
+<select  id="district">
+    <option value="">Select District</option>
+    
+</select>
+
+    
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+</head>
+<body>
+    <script>
+        class EmployeDet{
+            constructor(name,salary,Address,City){
+                this.name=name;
+                this.salary=salary;
+                this.Address=Address;
+                this.City=City;
+
+            }
+            //iniliazation
+            display(){
+                document.write("Name: "+this.name+"<br>");
+                  document.write("Salary: "+this.salary+"<br>");
+                    document.write("Address: "+this.Address+"<br>");
+                      document.write("City: "+this.City+"<br>");
+            }
+        }
+        //craete object
+        let obj1=new EmployeDet("Er.sandeep",5000,"Lucknow","Barabanki");
+         let obj2=new EmployeDet("Er.sandeep",5000,"Lucknow","Barabanki");
+          let obj3=new EmployeDet("Er.sandeep",5000,"Lucknow","Barabanki");
+           let obj4=new EmployeDet("Er.sandeep",5000,"Lucknow","Barabanki");
+
+           //call object
+       //    obj1.display();
+           obj2.display();
+        //   obj3.display();
+        //   obj4.display();
+    </script>
+    
+</body>
+</html>

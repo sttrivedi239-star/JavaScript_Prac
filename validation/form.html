@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script>
+        
+function Validation() {
+
+    // Name validation
+    var name = document.forms["frm"]["txtname"].value;
+
+    if (name.trim() == "") {
+        alert("Please enter your name");
+        return false;
+    }
+
+    // Mobile number validation
+    var mob = document.forms["frm"]["txtmob"].value;
+
+    if (mob == "") {
+        alert("Please enter your mobile number");
+        return false;
+    }
+
+    if (!/^[6-9][0-9]{9}$/.test(mob)) {
+        alert("Your mobile number is not valid");
+        return false;
+    }
+
+    // Email validation
+    var email = document.forms["frm"]["txtemail"].value;
+
+    if (email == "") {
+        alert("Please enter your email");
+        return false;
+    }
+
+    // File validation
+    var file = document.forms["frm"]["txtfile"].value;
+
+    if (file == "") {
+        alert("Please select a file");
+        return false;
+    }
+
+    var ext = file.substring(file.lastIndexOf(".")).toLowerCase();
+
+    if (ext == ".png" || ext == ".jpg" || ext == ".jpeg") {
+        alert("File uploaded successfully");
+    }
+    else {
+        alert("Please select PNG, JPG or JPEG file");
+        return false;
+    }
+
+    alert("Registration successful!");
+
+    return false;
+}
+
+    </script>
+  
+<!-- <script>
+function Validation(){
+    //check for name vlaue
+    var name=document.forms["frm"]["txtname"].value;
+    if(name==""){
+        alert("Plaese enter your name");
+        return false;
+    }
+    //chek value of mobile number
+    var mob=document.forms["frm"]["txtmob"].value;
+    if(mob==""){
+        alert("Plaese  enter your mobile number");
+        return false;
+    }else{
+        var ch=mob.charAt(0);
+        var len=mob.length;
+       if((len==10)&&(ch=='6'||ch=='7'||ch=='8'||ch=='9')) {
+   
+            alert("Valid Mobile Number")
+    }
+        else{
+            alert("your mobile numbber is not valid ");
+            return false;
+        }
+    }
+    //chek email validation
+   var email=document.forms["frm"]["txtemail"].value;
+    if(email==""){
+        alert("plaease enter the email");
+        return false;
+    }
+    //chek file uplaod control
+    var file=document.forms["frm"]["txtfile"].value;
+    if(file==""){
+        alert("plaese select file");
+        return false;
+    }else{
+        var ufile=file;
+        
+        var ext=ufile.substr(ufile.lastIndexOf(".")).toLowerCase();
+        if(ext ==".png" ||ext==".jpg" ||ext==".jpeg"){
+            alert("Thanks your file uplaod");
+
+        }else{
+            alert("please select another extension file");
+               return false;
+        }
+     
+    }
+    return true;
+}
+
+
+</script> -->
+
+</head>
+<body>
+    <div class="container">
+        <marquee  scrollamount="15" behavior="alternate"><i style="color: green; font-size: 50px;">Registration Form with Validation</i></marquee>
+        <div class="row">
+            <div class="col-sm-3"></div>
+            <div class="col-sm-6">
+                <form action="#" onsubmit="return  Validation()" name="frm" method="post">
+                    <input type="text" name="txtname" class="form-control" placeholder="Enter Name"> <br>
+                    <input type="number" name="txtmob" class="form-control" placeholder="Enter mobile number"><br>
+                    <input type="email" name="txtemail" class="form-control" placeholder="Enter email" ><br>
+                    <input type="file" name="txtfile" class="form-control" ><br>
+                    <input type="submit" class="btn btn-success form-control" value="SaveData">
+
+                </form>
+            </div>
+            <div class="col-sm-3"></div>
+
+        </div>
+    </div>
+   
+    
+</body>
+</html>

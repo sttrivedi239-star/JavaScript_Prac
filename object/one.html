@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Record</title>
+</head>
+<body>
+    <script>
+        let employe = {
+            Emp_Name: "Er. sandeep",
+            Emp_id: 101,
+            salary: 50000,
+            address: "Lucknow",
+
+            showRecord: function() {
+                alert("My Details is : " + this.Emp_Name);
+            }
+        };
+
+        document.write(employe.Emp_Name + "<br>");
+        document.write(employe.Emp_id + "<br>");
+        document.write(employe.salary + "<br>");
+        document.write(employe.address + "<br>");
+
+        employe.showRecord();
+    </script>
+</body>
+</html>

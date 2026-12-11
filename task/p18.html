@@ -1,0 +1,32 @@
+<script>
+    function table1() {
+  let n = 5;
+  for (let i = 1; i <= 10; i++) console.log(n + " x " + i + " = " + n * i);
+}
+table1();
+
+function table2(n) {
+  for (let i = 1; i <= 10; i++) console.log(n + " x " + i + " = " + n * i);
+}
+table2(5);
+
+function table3() {
+  let n = 5,
+    s = "";
+  for (let i = 1; i <= 10; i++) s += n + " x " + i + " = " + n * i + "\n";
+  return s;
+}
+console.log(table3());
+
+function table4(n) {
+  let s = "";
+  for (let i = 1; i <= 10; i++) s += n + " x " + i + " = " + n * i + "\n";
+  return s;
+}
+console.log(table4(5));
+
+const table5 = (n) =>
+  Array.from({ length: 10 }, (_, i) => `${n} x ${i + 1} = ${n * (i + 1)}`).join("\n");
+console.log(table5(5));
+
+</script>

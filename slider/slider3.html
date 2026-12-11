@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+    div{
+        height: 400px;
+        width: 100%;
+        background: gold;
+        color:green;
+        font-size: 60px;
+        text-align: center;
+        padding-top: 100px;
+        float: left;
+    }
+
+</style>
+
+  <script>
+     var colors=["cyan","lime","maroon","blue","yellow"];
+        var txt=["this is cyan color"," this is lime color","this is marron color","this is a blue color",
+        "this is a yellow color"];
+
+        var i=0;
+
+       
+        function f1(){
+            var d=document.getElementById("d1");
+            d.innerText=txt[i];
+            d.style.background=colors[i];
+            i++;
+            if(i==txt.length&& i==colors.length){
+                i=0;
+            }
+             window.setTimeout("f1()",1000);
+           
+        }
+    
+
+  </script>
+</head>
+<body onload="f1( )">
+    <center>
+        <h1>Change Automatic background and txt or Div with color</h1>
+        <hr>
+        <div id="d1">
+            This is apply for js in slide color
+        </div>
+    </center>
+    
+</body>
+</html>

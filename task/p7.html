@@ -1,0 +1,29 @@
+<script>
+    function evenOdd1() {
+  let n = 7;
+  if (n % 2 === 0) console.log(n, "is Even");
+  else console.log(n, "is Odd");
+}
+evenOdd1();
+
+function evenOdd2(n) {
+  if (n % 2 === 0) console.log(n, "is Even");
+  else console.log(n, "is Odd");
+}
+evenOdd2(8);
+
+function evenOdd3() {
+  let n = 7;
+  return n % 2 === 0 ? "Even" : "Odd";
+}
+console.log(evenOdd3());
+
+function evenOdd4(n) {
+  return n % 2 === 0 ? "Even" : "Odd";
+}
+console.log(evenOdd4(10));
+
+const evenOdd5 = (n) => (n % 2 === 0 ? "Even" : "Odd");
+console.log(evenOdd5(15));
+
+</script>

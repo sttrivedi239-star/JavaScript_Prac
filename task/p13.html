@@ -1,0 +1,28 @@
+<script>
+    function rect1() {
+  let l = 10,
+    w = 5;
+  console.log("Area:", l * w);
+}
+rect1();
+
+function rect2(l, w) {
+  console.log("Area:", l * w);
+}
+rect2(10, 5);
+
+function rect3() {
+  let l = 10,
+    w = 5;
+  return l * w;
+}
+console.log("Area:", rect3());
+
+function rect4(l, w) {
+  return l * w;
+}
+console.log("Area:", rect4(10, 5));
+
+const rect5 = (l, w) => l * w;
+console.log("Area:", rect5(10, 5));
+</script>

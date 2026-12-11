@@ -1,0 +1,34 @@
+<script>
+    function posNeg1() {
+  let n = -4;
+  if (n > 0) console.log("Positive");
+  else if (n < 0) console.log("Negative");
+  else console.log("Zero");
+}
+posNeg1();
+
+function posNeg2(n) {
+  if (n > 0) console.log("Positive");
+  else if (n < 0) console.log("Negative");
+  else console.log("Zero");
+}
+posNeg2(9);
+
+function posNeg3() {
+  let n = -4;
+  if (n > 0) return "Positive";
+  else if (n < 0) return "Negative";
+  else return "Zero";
+}
+console.log(posNeg3());
+
+function posNeg4(n) {
+  if (n > 0) return "Positive";
+  else if (n < 0) return "Negative";
+  else return "Zero";
+}
+console.log(posNeg4(0));
+
+const posNeg5 = (n) => (n > 0 ? "Positive" : n < 0 ? "Negative" : "Zero");
+console.log(posNeg5(-20));
+</script>

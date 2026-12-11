@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="icofont/icofont.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <script>
+        function getCaptcha() {
+            var strarr = "123456789abcdefgfABCDEFGF";
+            var code = "";
+
+            for (var i = 0; i < 5; i++) {
+                code = code + strarr[Math.floor(Math.random() * strarr.length)];
+            }
+
+            return code;
+        }
+
+        function demo() {
+            var c = getCaptcha();
+
+            document.getElementById("ct1").innerHTML = c;
+            document.getElementById("hdn1").value = c;
+        }
+
+        function checkCaptcha() {
+            var original = document.getElementById("hdn1").value;
+            var entered = document.getElementById("cc1").value;
+
+            if (entered == original) {
+                document.getElementById("result").innerHTML = "Captcha Match Ho Gaya!";
+                document.getElementById("result").style.color = "green";
+            }
+            else {
+                document.getElementById("result").innerHTML = "Captcha Match Nahi Hua!";
+                document.getElementById("result").style.color = "red";
+            }
+        }
+    </script>
+</head>
+<body onload="demo()">
+    <center>
+        <table>
+            <tr>
+                <td>
+                    <strike id="ct1" style="font-size: 40px;color: red;"> hg34d </strike>
+                </td>
+                <td>
+                    <span class="icofont-refresh"
+                    onclick="demo()"
+                    style="color: blue;font-size: 50px;cursor:pointer;">
+                    </span>
+                </td>
+                <td>Enter Captcha Code</td>
+                <td>
+                    <input type="hidden" id="hdn1">
+                </td>
+                <td>
+                    <input type="text" id="cc1" class="form-control">
+                </td>
+                <td>
+                    <button onclick="checkCaptcha()" class="btn btn-primary"> Validate</button>
+                </td>
+            </tr>
+        </table>
+
+        <h3 id="result"></h3>
+    </center>
+
+</body>
+</html>

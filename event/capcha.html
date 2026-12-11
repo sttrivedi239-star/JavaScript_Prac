@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3 id="captcha"></h3>
+
+<button onclick="generate()">Refresh</button>
+
+<script>
+function generate() {
+    let code = Math.random().toString(36).substring(2, 8);
+    document.getElementById("captcha").innerHTML = code;
+}
+
+generate();
+</script>
+
+</body>
+</html>

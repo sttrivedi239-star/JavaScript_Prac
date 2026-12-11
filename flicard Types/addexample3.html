@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+
+    <script>
+        var productdetails = [
+            {pname:"Shampoo", pic:"sandeep.jpg", price:50},
+            {pname:"Burger", pic:"sandeep.jpg", price:80},
+            {pname:"Biscuit", pic:"sandeep.jpg", price:10},
+            {pname:"Shoes", pic:"rty.jpg", price:2000}
+        ];
+
+        function f1() {
+
+            var table = "<table border='1' width='100%' cellpadding='15' bgcolor='cyan' cellspacing='10'>";
+
+            table += `
+                <tr>
+                    <th>Sr. No.</th>
+                    <th>Product Name</th>
+                    <th>Product Pictures</th>
+                    <th>Product Select</th>
+                    <th>Product Price</th>
+                </tr>
+            `;
+
+            for (var i = 0; i < productdetails.length; i++) {
+
+                table += `
+                    <tr>
+                        <td>${i + 1}</td>
+                        <td>${productdetails[i].pname}</td>
+                        <td>
+                            <img src="${productdetails[i].pic}"
+                            width="100" height="100">
+                        </td>
+                        <td>
+                            <input type="checkbox"
+                            onchange="calculateTotal()"
+                            class="product"
+                            value="${productdetails[i].price}">
+                        </td>
+                        <td>${productdetails[i].price}</td>
+                    </tr>
+                `;
+            }
+
+            table += `
+                <tr>
+                    <th colspan="4">Total Price</th>
+                    <th id="total">0</th>
+                </tr>
+            `;
+
+            table += "</table>";
+
+            document.getElementById("demo").innerHTML = table;
+        }
+
+        function calculateTotal() {
+
+            var products = document.getElementsByClassName("product");
+
+            var total = 0;
+
+            for (var i = 0; i < products.length; i++) {
+
+                if (products[i].checked) {
+                    total += Number(products[i].value);
+                }
+            }
+
+            document.getElementById("total").innerHTML = total;
+        }
+
+    </script>
+</head>
+
+<body onload="f1()">
+
+    <h2>Product Details</h2>
+
+    <div id="demo"></div>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="icofont/icofont.min.css">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <script>
+function getCaptcha(){
+    var strarr="123456789abcdefgfABCDEFGF";
+    var code="";
+    for(var i=0;i<5;i++){
+        code=code+strarr[Math.floor(Math.random()*20)];
+    }
+    return code;
+}
+function demo(){
+    var c=getCaptcha();
+    document.getElementById("ct1").innerHTML=c;
+    document.getElementById("hdn1").value=c;
+}
+   </script>
+</head>
+<body>
+    <center>
+    <table>
+        <tr>
+            <td><strike id="ct1" style="font-size: 40px;color: red;">hg34d</strike></td>
+            
+            <td><span class="icofont-refresh" onclick="demo()" style="color: blue;font-size: 50px;"></span></td>
+            <td>Enter Capacha code</td>
+            <td><input type="hidden" name="hdn1" id="hdn1" class="form-control"></td>
+            <td><input type="text" name="cc1" class="form-control"></td>
+        </tr>
+    </table>
+    </center>
+    
+</body>
+</html>

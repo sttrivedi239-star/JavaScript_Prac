@@ -1,0 +1,32 @@
+ <!-- write a program in js to use of click event -->
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+<script>
+function f1(){
+    var b=document.getElementById("btn").value;
+    if(b=="ON"){
+        document.getElementById("img1").src="bulf on.jpg";
+        document.getElementById("btn").value="OFF";
+    }
+    else{
+        document.getElementById("img1").src="bulf off.jpg";
+        document.getElementById("btn").value="ON";
+
+    }
+}
+</script>
+  </head>
+  <body>
+         <h1 style="text-align: center;">Click Here for ON Bulf</h1>
+    <hr>
+    <br><br>
+ 
+    <center>
+    <img src="bulf off.jpg" id="img1" height="405px" width="310px">
+    <br><br>
+    <input type="button" id="btn" value="ON"  onclick="f1()" style="background: red;font-size: 30px; color: white;font-weight: bold;">
+    </center>
+   
+  </body>
+  </html>

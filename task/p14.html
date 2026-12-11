@@ -1,0 +1,26 @@
+<script>
+    function circle1() {
+  let r = 7;
+  console.log("Area:", (Math.PI * r * r).toFixed(2));
+}
+circle1();
+
+function circle2(r) {
+  console.log("Area:", (Math.PI * r * r).toFixed(2));
+}
+circle2(7);
+
+function circle3() {
+  let r = 7;
+  return Math.PI * r * r;
+}
+console.log("Area:", circle3().toFixed(2));
+
+function circle4(r) {
+  return Math.PI * r * r;
+}
+console.log("Area:", circle4(7).toFixed(2));
+
+const circle5 = (r) => Math.PI * r * r;
+console.log("Area:", circle5(7).toFixed(2));
+</script>

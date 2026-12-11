@@ -1,0 +1,42 @@
+<script>
+    function largest3_1() {
+  let a = 10,
+    b = 30,
+    c = 20,
+    max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  console.log("Largest:", max);
+}
+largest3_1();
+
+function largest3_2(a, b, c) {
+  let max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  console.log("Largest:", max);
+}
+largest3_2(10, 30, 20);
+
+function largest3_3() {
+  let a = 10,
+    b = 30,
+    c = 20,
+    max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  return max;
+}
+console.log("Largest:", largest3_3());
+
+function largest3_4(a, b, c) {
+  let max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  return max;
+}
+console.log("Largest:", largest3_4(10, 30, 20));
+
+const largest3_5 = (a, b, c) => Math.max(a, b, c);
+console.log("Largest:", largest3_5(10, 30, 20));
+</script>

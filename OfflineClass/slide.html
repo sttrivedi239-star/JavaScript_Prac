@@ -1,0 +1,26 @@
+<!-- write a program in js create slider by using onload  -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var arrImg=["top1.jpg","vipin.jpg","top1.jpg","vipin.jpg"];
+        var i=0;
+        function f1(){
+            document.getElementById("imgslider").src=arrImg[i];
+            i++;
+            if(i==arrImg.length){
+                i=0;
+            }
+            window.setTimeout("f1()",1500);
+        }
+    </script>
+ </head>
+ <body onload="f1()">
+   <div id="slider">
+    <img src="top1.jpg" id="imgslider" height="550px" width="100%">
+   </div>
+ </body>
+ </html>

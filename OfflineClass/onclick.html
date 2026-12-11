@@ -1,0 +1,24 @@
+<!-- write a program in js to use of random function and event use onload,if we referece browser then changed color full screen in random. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="a1" onload="f1()">
+    <script>
+        var c="#",i;
+        var arr="0123456789ABCDEF";
+        for(i=0;i<6;i++){
+            c=c+arr[Math.floor(Math.random()*10)];
+        }
+        alert(c);
+        function f1(){
+
+            document.getElementById("a1").style.background=c;
+        }
+    </script>
+</body >
+</html>

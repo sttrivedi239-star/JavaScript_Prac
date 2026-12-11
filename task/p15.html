@@ -1,0 +1,28 @@
+<script>
+    function tri1() {
+  let b = 10,
+    h = 6;
+  console.log("Area:", 0.5 * b * h);
+}
+tri1();
+
+function tri2(b, h) {
+  console.log("Area:", 0.5 * b * h);
+}
+tri2(10, 6);
+
+function tri3() {
+  let b = 10,
+    h = 6;
+  return 0.5 * b * h;
+}
+console.log("Area:", tri3());
+
+function tri4(b, h) {
+  return 0.5 * b * h;
+}
+console.log("Area:", tri4(10, 6));
+
+const tri5 = (b, h) => 0.5 * b * h;
+console.log("Area:", tri5(10, 6));
+</script>

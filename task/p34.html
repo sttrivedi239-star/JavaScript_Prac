@@ -1,0 +1,46 @@
+<script>
+    function swap1() {
+  let a = 10,
+    b = 20;
+  console.log("Before: a =", a, "b =", b);
+  let temp = a;
+  a = b;
+  b = temp;
+  console.log("After : a =", a, "b =", b);
+}
+swap1();
+
+function swap2(a, b) {
+  console.log("Before: a =", a, "b =", b);
+  let temp = a;
+  a = b;
+  b = temp;
+  console.log("After : a =", a, "b =", b);
+}
+swap2(10, 20);
+
+function swap3() {
+  let a = 10,
+    b = 20;
+  let temp = a;
+  a = b;
+  b = temp;
+  return [a, b];
+}
+let r3 = swap3();
+console.log("After swap: a =", r3[0], "b =", r3[1]);
+
+function swap4(a, b) {
+  let temp = a;
+  a = b;
+  b = temp;
+  return [a, b];
+}
+let [x4, y4] = swap4(10, 20);
+console.log("After swap: a =", x4, "b =", y4);
+
+const swap5 = (a, b) => [b, a];
+let [x5, y5] = swap5(10, 20);
+console.log("After swap: a =", x5, "b =", y5);
+
+</script>

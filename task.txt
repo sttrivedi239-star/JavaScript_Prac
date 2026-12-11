@@ -1,0 +1,1269 @@
++-=========================== Q1. SQUARE ===========================
+function square1() {
+  let n = 5;
+  console.log("Square:", n * n);
+}
+square1();
+
+function square2(n) {
+  console.log("Square:", n * n);
+}
+square2(5);
+
+function square3() {
+  let n = 5;
+  return n * n;
+}
+console.log("Square:", square3());
+
+function square4(n) {
+  return n * n;
+}
+console.log("Square:", square4(5));
+
+const square5 = (n) => n * n;
+console.log("Square:", square5(5));
+
+//=========================== Q2. CUBE ===========================
+function cube1() {
+  let n = 3;
+  console.log("Cube:", n * n * n);
+}
+cube1();
+
+function cube2(n) {
+  console.log("Cube:", n * n * n);
+}
+cube2(3);
+
+function cube3() {
+  let n = 3;
+  return n * n * n;
+}
+console.log("Cube:", cube3());
+
+function cube4(n) {
+  return n * n * n;
+}
+console.log("Cube:", cube4(3));
+
+const cube5 = (n) => n ** 3;
+console.log("Cube:", cube5(3));
+
+//=========================== Q3. EVEN OR ODD ===========================
+function evenOdd1() {
+  let n = 7;
+  if (n % 2 === 0) console.log(n, "is Even");
+  else console.log(n, "is Odd");
+}
+evenOdd1();
+
+function evenOdd2(n) {
+  if (n % 2 === 0) console.log(n, "is Even");
+  else console.log(n, "is Odd");
+}
+evenOdd2(8);
+
+function evenOdd3() {
+  let n = 7;
+  return n % 2 === 0 ? "Even" : "Odd";
+}
+console.log(evenOdd3());
+
+function evenOdd4(n) {
+  return n % 2 === 0 ? "Even" : "Odd";
+}
+console.log(evenOdd4(10));
+
+const evenOdd5 = (n) => (n % 2 === 0 ? "Even" : "Odd");
+console.log(evenOdd5(15));
+
+//=========================== Q4. POSITIVE OR NEGATIVE ===========================
+function posNeg1() {
+  let n = -4;
+  if (n > 0) console.log("Positive");
+  else if (n < 0) console.log("Negative");
+  else console.log("Zero");
+}
+posNeg1();
+
+function posNeg2(n) {
+  if (n > 0) console.log("Positive");
+  else if (n < 0) console.log("Negative");
+  else console.log("Zero");
+}
+posNeg2(9);
+
+function posNeg3() {
+  let n = -4;
+  if (n > 0) return "Positive";
+  else if (n < 0) return "Negative";
+  else return "Zero";
+}
+console.log(posNeg3());
+
+function posNeg4(n) {
+  if (n > 0) return "Positive";
+  else if (n < 0) return "Negative";
+  else return "Zero";
+}
+console.log(posNeg4(0));
+
+const posNeg5 = (n) => (n > 0 ? "Positive" : n < 0 ? "Negative" : "Zero");
+console.log(posNeg5(-20));
+
+//=========================== Q5. LARGEST OF TWO NUMBERS ===========================
+function largest2_1() {
+  let a = 10,
+    b = 20;
+  console.log("Largest:", a > b ? a : b);
+}
+largest2_1();
+
+function largest2_2(a, b) {
+  console.log("Largest:", a > b ? a : b);
+}
+largest2_2(10, 20);
+
+function largest2_3() {
+  let a = 10,
+    b = 20;
+  return a > b ? a : b;
+}
+console.log("Largest:", largest2_3());
+
+function largest2_4(a, b) {
+  return a > b ? a : b;
+}
+console.log("Largest:", largest2_4(10, 20));
+
+const largest2_5 = (a, b) => (a > b ? a : b);
+console.log("Largest:", largest2_5(10, 20));
+
+//=========================== Q6. LARGEST OF THREE NUMBERS ===========================
+function largest3_1() {
+  let a = 10,
+    b = 30,
+    c = 20,
+    max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  console.log("Largest:", max);
+}
+largest3_1();
+
+function largest3_2(a, b, c) {
+  let max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  console.log("Largest:", max);
+}
+largest3_2(10, 30, 20);
+
+function largest3_3() {
+  let a = 10,
+    b = 30,
+    c = 20,
+    max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  return max;
+}
+console.log("Largest:", largest3_3());
+
+function largest3_4(a, b, c) {
+  let max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  return max;
+}
+console.log("Largest:", largest3_4(10, 30, 20));
+
+const largest3_5 = (a, b, c) => Math.max(a, b, c);
+console.log("Largest:", largest3_5(10, 30, 20));
+
+//=========================== Q7. SMALLEST OF THREE NUMBERS ===========================
+function smallest3_1() {
+  let a = 10,
+    b = 30,
+    c = 20,
+    min = a;
+  if (b < min) min = b;
+  if (c < min) min = c;
+  console.log("Smallest:", min);
+}
+smallest3_1();
+
+function smallest3_2(a, b, c) {
+  let min = a;
+  if (b < min) min = b;
+  if (c < min) min = c;
+  console.log("Smallest:", min);
+}
+smallest3_2(10, 30, 20);
+
+function smallest3_3() {
+  let a = 10,
+    b = 30,
+    c = 20,
+    min = a;
+  if (b < min) min = b;
+  if (c < min) min = c;
+  return min;
+}
+console.log("Smallest:", smallest3_3());
+
+function smallest3_4(a, b, c) {
+  let min = a;
+  if (b < min) min = b;
+  if (c < min) min = c;
+  return min;
+}
+console.log("Smallest:", smallest3_4(10, 30, 20));
+
+const smallest3_5 = (a, b, c) => Math.min(a, b, c);
+console.log("Smallest:", smallest3_5(10, 30, 20));
+
+//=========================== Q8. SIMPLE INTEREST ===========================
+function si1() {
+  let p = 1000,
+    r = 5,
+    t = 2;
+  console.log("Simple Interest:", (p * r * t) / 100);
+}
+si1();
+
+function si2(p, r, t) {
+  console.log("Simple Interest:", (p * r * t) / 100);
+}
+si2(1000, 5, 2);
+
+function si3() {
+  let p = 1000,
+    r = 5,
+    t = 2;
+  return (p * r * t) / 100;
+}
+console.log("Simple Interest:", si3());
+
+function si4(p, r, t) {
+  return (p * r * t) / 100;
+}
+console.log("Simple Interest:", si4(1000, 5, 2));
+
+const si5 = (p, r, t) => (p * r * t) / 100;
+console.log("Simple Interest:", si5(1000, 5, 2));
+
+//=========================== Q9. AREA OF RECTANGLE ===========================
+function rect1() {
+  let l = 10,
+    w = 5;
+  console.log("Area:", l * w);
+}
+rect1();
+
+function rect2(l, w) {
+  console.log("Area:", l * w);
+}
+rect2(10, 5);
+
+function rect3() {
+  let l = 10,
+    w = 5;
+  return l * w;
+}
+console.log("Area:", rect3());
+
+function rect4(l, w) {
+  return l * w;
+}
+console.log("Area:", rect4(10, 5));
+
+const rect5 = (l, w) => l * w;
+console.log("Area:", rect5(10, 5));
+
+//=========================== Q10. AREA OF CIRCLE ===========================
+function circle1() {
+  let r = 7;
+  console.log("Area:", (Math.PI * r * r).toFixed(2));
+}
+circle1();
+
+function circle2(r) {
+  console.log("Area:", (Math.PI * r * r).toFixed(2));
+}
+circle2(7);
+
+function circle3() {
+  let r = 7;
+  return Math.PI * r * r;
+}
+console.log("Area:", circle3().toFixed(2));
+
+function circle4(r) {
+  return Math.PI * r * r;
+}
+console.log("Area:", circle4(7).toFixed(2));
+
+const circle5 = (r) => Math.PI * r * r;
+console.log("Area:", circle5(7).toFixed(2));
+
+//=========================== Q11. AREA OF TRIANGLE ===========================
+function tri1() {
+  let b = 10,
+    h = 6;
+  console.log("Area:", 0.5 * b * h);
+}
+tri1();
+
+function tri2(b, h) {
+  console.log("Area:", 0.5 * b * h);
+}
+tri2(10, 6);
+
+function tri3() {
+  let b = 10,
+    h = 6;
+  return 0.5 * b * h;
+}
+console.log("Area:", tri3());
+
+function tri4(b, h) {
+  return 0.5 * b * h;
+}
+console.log("Area:", tri4(10, 6));
+
+const tri5 = (b, h) => 0.5 * b * h;
+console.log("Area:", tri5(10, 6));
+
+//=========================== Q12. FACTORIAL ===========================
+function fact1() {
+  let n = 5,
+    f = 1;
+  for (let i = 1; i <= n; i++) f *= i;
+  console.log("Factorial:", f);
+}
+fact1();
+
+function fact2(n) {
+  let f = 1;
+  for (let i = 1; i <= n; i++) f *= i;
+  console.log("Factorial:", f);
+}
+fact2(5);
+
+function fact3() {
+  let n = 5,
+    f = 1;
+  for (let i = 1; i <= n; i++) f *= i;
+  return f;
+}
+console.log("Factorial:", fact3());
+
+function fact4(n) {
+  let f = 1;
+  for (let i = 1; i <= n; i++) f *= i;
+  return f;
+}
+console.log("Factorial:", fact4(5));
+
+const fact5 = (n) => (n <= 1 ? 1 : n * fact5(n - 1));
+console.log("Factorial:", fact5(5));
+
+//=========================== Q13. PRINT 1 TO 10 ===========================
+function print1() {
+  for (let i = 1; i <= 10; i++) console.log(i);
+}
+print1();
+// (n = limit)
+function print2(n) {
+  for (let i = 1; i <= n; i++) console.log(i);
+}
+print2(10);
+
+function print3() {
+  let s = "";
+  for (let i = 1; i <= 10; i++) s += i + " ";
+  return s;
+}
+console.log(print3());
+
+function print4(n) {
+  let s = "";
+  for (let i = 1; i <= n; i++) s += i + " ";
+  return s;
+}
+console.log(print4(10));
+
+const print5 = (n) => Array.from({ length: n }, (_, i) => i + 1).join(" ");
+console.log(print5(10));
+
+//=========================== Q14. MULTIPLICATION TABLE ===========================
+function table1() {
+  let n = 5;
+  for (let i = 1; i <= 10; i++) console.log(n + " x " + i + " = " + n * i);
+}
+table1();
+
+function table2(n) {
+  for (let i = 1; i <= 10; i++) console.log(n + " x " + i + " = " + n * i);
+}
+table2(5);
+
+function table3() {
+  let n = 5,
+    s = "";
+  for (let i = 1; i <= 10; i++) s += n + " x " + i + " = " + n * i + "\n";
+  return s;
+}
+console.log(table3());
+
+function table4(n) {
+  let s = "";
+  for (let i = 1; i <= 10; i++) s += n + " x " + i + " = " + n * i + "\n";
+  return s;
+}
+console.log(table4(5));
+
+const table5 = (n) =>
+  Array.from({ length: 10 }, (_, i) => `${n} x ${i + 1} = ${n * (i + 1)}`).join("\n");
+console.log(table5(5));
+
+//=========================== Q15. SUM OF 1 TO 100 ===========================
+function sum1() {
+  let s = 0;
+  for (let i = 1; i <= 100; i++) s += i;
+  console.log("Sum:", s);
+}
+sum1();
+// (n = last number)
+function sum2(n) {
+  let s = 0;
+  for (let i = 1; i <= n; i++) s += i;
+  console.log("Sum:", s);
+}
+sum2(100);
+
+function sum3() {
+  let s = 0;
+  for (let i = 1; i <= 100; i++) s += i;
+  return s;
+}
+console.log("Sum:", sum3());
+
+function sum4(n) {
+  let s = 0;
+  for (let i = 1; i <= n; i++) s += i;
+  return s;
+}
+console.log("Sum:", sum4(100));
+
+const sum5 = (n) => (n * (n + 1)) / 2;
+console.log("Sum:", sum5(100));
+
+//=========================== Q16. PRIME OR NOT ===========================
+function prime1() {
+  let n = 17,
+    isPrime = n > 1;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) {
+      isPrime = false;
+      break;
+    }
+  }
+  console.log(n, isPrime ? "is Prime" : "is Not Prime");
+}
+prime1();
+
+function prime2(n) {
+  let isPrime = n > 1;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) {
+      isPrime = false;
+      break;
+    }
+  }
+  console.log(n, isPrime ? "is Prime" : "is Not Prime");
+}
+prime2(20);
+
+function prime3() {
+  let n = 17;
+  if (n < 2) return false;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) return false;
+  }
+  return true;
+}
+console.log(prime3() ? "Prime" : "Not Prime");
+
+function prime4(n) {
+  if (n < 2) return false;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) return false;
+  }
+  return true;
+}
+console.log(prime4(29) ? "Prime" : "Not Prime");
+
+const prime5 = (n) => {
+  if (n < 2) return false;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) return false;
+  }
+  return true;
+};
+console.log(prime5(15) ? "Prime" : "Not Prime");
+
+//=========================== Q17. LEAP YEAR ===========================
+function leap1() {
+  let y = 2024;
+  if ((y % 4 === 0 && y % 100 !== 0) || y % 400 === 0) console.log(y, "is Leap Year");
+  else console.log(y, "is Not Leap Year");
+}
+leap1();
+
+function leap2(y) {
+  if ((y % 4 === 0 && y % 100 !== 0) || y % 400 === 0) console.log(y, "is Leap Year");
+  else console.log(y, "is Not Leap Year");
+}
+leap2(2023);
+
+function leap3() {
+  let y = 2024;
+  return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+}
+console.log(leap3() ? "Leap Year" : "Not Leap Year");
+
+function leap4(y) {
+  return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+}
+console.log(leap4(1900) ? "Leap Year" : "Not Leap Year");
+
+const leap5 = (y) => (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+console.log(leap5(2000) ? "Leap Year" : "Not Leap Year");
+
+//=========================== Q18. REVERSE A NUMBER ===========================
+function revNum1() {
+  let n = 1234,
+    rev = 0;
+  while (n > 0) {
+    rev = rev * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  console.log("Reverse:", rev);
+}
+revNum1();
+
+function revNum2(n) {
+  let rev = 0;
+  while (n > 0) {
+    rev = rev * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  console.log("Reverse:", rev);
+}
+revNum2(1234);
+
+function revNum3() {
+  let n = 1234,
+    rev = 0;
+  while (n > 0) {
+    rev = rev * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  return rev;
+}
+console.log("Reverse:", revNum3());
+
+function revNum4(n) {
+  let rev = 0;
+  while (n > 0) {
+    rev = rev * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  return rev;
+}
+console.log("Reverse:", revNum4(1234));
+
+const revNum5 = (n) => Number(String(n).split("").reverse().join(""));
+console.log("Reverse:", revNum5(1234));
+
+//=========================== Q19. REVERSE A STRING ===========================
+function revStr1() {
+  let s = "hello",
+    rev = "";
+  for (let i = s.length - 1; i >= 0; i--) rev += s[i];
+  console.log("Reverse:", rev);
+}
+revStr1();
+
+function revStr2(s) {
+  let rev = "";
+  for (let i = s.length - 1; i >= 0; i--) rev += s[i];
+  console.log("Reverse:", rev);
+}
+revStr2("hello");
+
+function revStr3() {
+  let s = "hello",
+    rev = "";
+  for (let i = s.length - 1; i >= 0; i--) rev += s[i];
+  return rev;
+}
+console.log("Reverse:", revStr3());
+
+function revStr4(s) {
+  let rev = "";
+  for (let i = s.length - 1; i >= 0; i--) rev += s[i];
+  return rev;
+}
+console.log("Reverse:", revStr4("hello"));
+
+const revStr5 = (s) => s.split("").reverse().join("");
+console.log("Reverse:", revStr5("hello"));
+
+//=========================== Q20. PALINDROME NUMBER ===========================
+function palNum1() {
+  let n = 121,
+    t = n,
+    rev = 0;
+  while (t > 0) {
+    rev = rev * 10 + (t % 10);
+    t = Math.floor(t / 10);
+  }
+  console.log(n, rev === n ? "is Palindrome" : "is Not Palindrome");
+}
+palNum1();
+
+function palNum2(n) {
+  let t = n,
+    rev = 0;
+  while (t > 0) {
+    rev = rev * 10 + (t % 10);
+    t = Math.floor(t / 10);
+  }
+  console.log(n, rev === n ? "is Palindrome" : "is Not Palindrome");
+}
+palNum2(123);
+
+function palNum3() {
+  let n = 121,
+    t = n,
+    rev = 0;
+  while (t > 0) {
+    rev = rev * 10 + (t % 10);
+    t = Math.floor(t / 10);
+  }
+  return rev === n;
+}
+console.log(palNum3() ? "Palindrome" : "Not Palindrome");
+
+function palNum4(n) {
+  let t = n,
+    rev = 0;
+  while (t > 0) {
+    rev = rev * 10 + (t % 10);
+    t = Math.floor(t / 10);
+  }
+  return rev === n;
+}
+console.log(palNum4(1331) ? "Palindrome" : "Not Palindrome");
+
+const palNum5 = (n) => String(n) === String(n).split("").reverse().join("");
+console.log(palNum5(454) ? "Palindrome" : "Not Palindrome");
+
+//=========================== Q21. PALINDROME STRING ===========================
+function palStr1() {
+  let s = "madam",
+    rev = s.split("").reverse().join("");
+  console.log(s, s === rev ? "is Palindrome" : "is Not Palindrome");
+}
+palStr1();
+
+function palStr2(s) {
+  let rev = s.split("").reverse().join("");
+  console.log(s, s === rev ? "is Palindrome" : "is Not Palindrome");
+}
+palStr2("hello");
+
+function palStr3() {
+  let s = "madam";
+  return s === s.split("").reverse().join("");
+}
+console.log(palStr3() ? "Palindrome" : "Not Palindrome");
+
+function palStr4(s) {
+  return s === s.split("").reverse().join("");
+}
+console.log(palStr4("level") ? "Palindrome" : "Not Palindrome");
+
+const palStr5 = (s) => s === [...s].reverse().join("");
+console.log(palStr5("nitin") ? "Palindrome" : "Not Palindrome");
+
+//=========================== Q22. COUNT DIGITS ===========================
+function countDigits1() {
+  let n = 12345,
+    c = 0;
+  while (n > 0) {
+    c++;
+    n = Math.floor(n / 10);
+  }
+  console.log("Digits:", c);
+}
+countDigits1();
+
+function countDigits2(n) {
+  let c = 0;
+  while (n > 0) {
+    c++;
+    n = Math.floor(n / 10);
+  }
+  console.log("Digits:", c);
+}
+countDigits2(12345);
+
+function countDigits3() {
+  let n = 12345,
+    c = 0;
+  while (n > 0) {
+    c++;
+    n = Math.floor(n / 10);
+  }
+  return c;
+}
+console.log("Digits:", countDigits3());
+
+function countDigits4(n) {
+  let c = 0;
+  while (n > 0) {
+    c++;
+    n = Math.floor(n / 10);
+  }
+  return c;
+}
+console.log("Digits:", countDigits4(12345));
+
+const countDigits5 = (n) => String(Math.abs(n)).length;
+console.log("Digits:", countDigits5(12345));
+
+//=========================== Q23. SUM OF DIGITS ===========================
+function sumDigits1() {
+  let n = 1234,
+    s = 0;
+  while (n > 0) {
+    s += n % 10;
+    n = Math.floor(n / 10);
+  }
+  console.log("Sum of digits:", s);
+}
+sumDigits1();
+
+function sumDigits2(n) {
+  let s = 0;
+  while (n > 0) {
+    s += n % 10;
+    n = Math.floor(n / 10);
+  }
+  console.log("Sum of digits:", s);
+}
+sumDigits2(1234);
+
+function sumDigits3() {
+  let n = 1234,
+    s = 0;
+  while (n > 0) {
+    s += n % 10;
+    n = Math.floor(n / 10);
+  }
+  return s;
+}
+console.log("Sum of digits:", sumDigits3());
+
+function sumDigits4(n) {
+  let s = 0;
+  while (n > 0) {
+    s += n % 10;
+    n = Math.floor(n / 10);
+  }
+  return s;
+}
+console.log("Sum of digits:", sumDigits4(1234));
+
+const sumDigits5 = (n) =>
+  String(n)
+    .split("")
+    .reduce((a, d) => a + Number(d), 0);
+console.log("Sum of digits:", sumDigits5(1234));
+
+//=========================== Q24. CELSIUS TO FAHRENHEIT ===========================
+function c2f1() {
+  let c = 37;
+  console.log("Fahrenheit:", (c * 9) / 5 + 32);
+}
+c2f1();
+
+function c2f2(c) {
+  console.log("Fahrenheit:", (c * 9) / 5 + 32);
+}
+c2f2(37);
+
+function c2f3() {
+  let c = 37;
+  return (c * 9) / 5 + 32;
+}
+console.log("Fahrenheit:", c2f3());
+
+function c2f4(c) {
+  return (c * 9) / 5 + 32;
+}
+console.log("Fahrenheit:", c2f4(37));
+
+const c2f5 = (c) => (c * 9) / 5 + 32;
+console.log("Fahrenheit:", c2f5(37));
+
+//=========================== Q25. FAHRENHEIT TO CELSIUS ===========================
+function f2c1() {
+  let f = 98.6;
+  console.log("Celsius:", ((f - 32) * 5) / 9);
+}
+f2c1();
+
+function f2c2(f) {
+  console.log("Celsius:", ((f - 32) * 5) / 9);
+}
+f2c2(98.6);
+
+function f2c3() {
+  let f = 98.6;
+  return ((f - 32) * 5) / 9;
+}
+console.log("Celsius:", f2c3());
+
+function f2c4(f) {
+  return ((f - 32) * 5) / 9;
+}
+console.log("Celsius:", f2c4(98.6));
+
+const f2c5 = (f) => ((f - 32) * 5) / 9;
+console.log("Celsius:", f2c5(98.6));
+
+//=========================== Q26. MAXIMUM IN ARRAY ===========================
+function maxArr1() {
+  let arr = [12, 45, 7, 89, 23],
+    max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) max = arr[i];
+  }
+  console.log("Maximum:", max);
+}
+maxArr1();
+
+function maxArr2(arr) {
+  let max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) max = arr[i];
+  }
+  console.log("Maximum:", max);
+}
+maxArr2([12, 45, 7, 89, 23]);
+
+function maxArr3() {
+  let arr = [12, 45, 7, 89, 23],
+    max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) max = arr[i];
+  }
+  return max;
+}
+console.log("Maximum:", maxArr3());
+
+function maxArr4(arr) {
+  let max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) max = arr[i];
+  }
+  return max;
+}
+console.log("Maximum:", maxArr4([12, 45, 7, 89, 23]));
+
+const maxArr5 = (arr) => Math.max(...arr);
+console.log("Maximum:", maxArr5([12, 45, 7, 89, 23]));
+
+//=========================== Q27. MINIMUM IN ARRAY ===========================
+function minArr1() {
+  let arr = [12, 45, 7, 89, 23],
+    min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) min = arr[i];
+  }
+  console.log("Minimum:", min);
+}
+minArr1();
+
+function minArr2(arr) {
+  let min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) min = arr[i];
+  }
+  console.log("Minimum:", min);
+}
+minArr2([12, 45, 7, 89, 23]);
+
+function minArr3() {
+  let arr = [12, 45, 7, 89, 23],
+    min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) min = arr[i];
+  }
+  return min;
+}
+console.log("Minimum:", minArr3());
+
+function minArr4(arr) {
+  let min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) min = arr[i];
+  }
+  return min;
+}
+console.log("Minimum:", minArr4([12, 45, 7, 89, 23]));
+
+const minArr5 = (arr) => Math.min(...arr);
+console.log("Minimum:", minArr5([12, 45, 7, 89, 23]));
+
+//=========================== Q28. AVERAGE OF THREE NUMBERS ===========================
+function avg1() {
+  let a = 10,
+    b = 20,
+    c = 30;
+  console.log("Average:", (a + b + c) / 3);
+}
+avg1();
+
+function avg2(a, b, c) {
+  console.log("Average:", (a + b + c) / 3);
+}
+avg2(10, 20, 30);
+
+function avg3() {
+  let a = 10,
+    b = 20,
+    c = 30;
+  return (a + b + c) / 3;
+}
+console.log("Average:", avg3());
+
+function avg4(a, b, c) {
+  return (a + b + c) / 3;
+}
+console.log("Average:", avg4(10, 20, 30));
+
+const avg5 = (a, b, c) => (a + b + c) / 3;
+console.log("Average:", avg5(10, 20, 30));
+
+//=========================== Q29. SWAP TWO NUMBERS ===========================
+function swap1() {
+  let a = 10,
+    b = 20;
+  console.log("Before: a =", a, "b =", b);
+  let temp = a;
+  a = b;
+  b = temp;
+  console.log("After : a =", a, "b =", b);
+}
+swap1();
+
+function swap2(a, b) {
+  console.log("Before: a =", a, "b =", b);
+  let temp = a;
+  a = b;
+  b = temp;
+  console.log("After : a =", a, "b =", b);
+}
+swap2(10, 20);
+
+function swap3() {
+  let a = 10,
+    b = 20;
+  let temp = a;
+  a = b;
+  b = temp;
+  return [a, b];
+}
+let r3 = swap3();
+console.log("After swap: a =", r3[0], "b =", r3[1]);
+
+function swap4(a, b) {
+  let temp = a;
+  a = b;
+  b = temp;
+  return [a, b];
+}
+let [x4, y4] = swap4(10, 20);
+console.log("After swap: a =", x4, "b =", y4);
+
+const swap5 = (a, b) => [b, a];
+let [x5, y5] = swap5(10, 20);
+console.log("After swap: a =", x5, "b =", y5);
+
+//=========================== Q30. RANDOM NUMBER ===========================
+// (1 to 100)
+function random1() {
+  console.log("Random:", Math.floor(Math.random() * 100) + 1);
+}
+random1();
+// (1 to max)
+function random2(max) {
+  console.log("Random:", Math.floor(Math.random() * max) + 1);
+}
+random2(50);
+
+function random3() {
+  return Math.floor(Math.random() * 100) + 1;
+}
+console.log("Random:", random3());
+// (min to max)
+function random4(min, max) {
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+console.log("Random:", random4(10, 50));
+
+const random5 = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
+console.log("Random:", random5(1, 6));
+
+//=========================== Q31. VOTING ELIGIBILITY ===========================
+function vote1() {
+  let age = 20;
+  if (age >= 18) console.log("Eligible to vote");
+  else console.log("Not eligible to vote");
+}
+vote1();
+
+function vote2(age) {
+  if (age >= 18) console.log("Eligible to vote");
+  else console.log("Not eligible to vote");
+}
+vote2(16);
+
+function vote3() {
+  let age = 20;
+  return age >= 18 ? "Eligible to vote" : "Not eligible to vote";
+}
+console.log(vote3());
+
+function vote4(age) {
+  return age >= 18 ? "Eligible to vote" : "Not eligible to vote";
+}
+console.log(vote4(18));
+
+const vote5 = (age) => (age >= 18 ? "Eligible to vote" : "Not eligible to vote");
+console.log(vote5(15));
+
+//=========================== Q32. PERCENTAGE OF FIVE SUBJECTS ===========================
+// (har subject 100 marks ka, total = 500)
+function percent1() {
+  let m1 = 80,
+    m2 = 75,
+    m3 = 90,
+    m4 = 85,
+    m5 = 70;
+  let total = m1 + m2 + m3 + m4 + m5;
+  console.log("Total:", total, "Percentage:", (total / 500) * 100 + "%");
+}
+percent1();
+
+function percent2(m1, m2, m3, m4, m5) {
+  let total = m1 + m2 + m3 + m4 + m5;
+  console.log("Total:", total, "Percentage:", (total / 500) * 100 + "%");
+}
+percent2(80, 75, 90, 85, 70);
+
+function percent3() {
+  let m1 = 80,
+    m2 = 75,
+    m3 = 90,
+    m4 = 85,
+    m5 = 70;
+  return ((m1 + m2 + m3 + m4 + m5) / 500) * 100;
+}
+console.log("Percentage:", percent3() + "%");
+
+function percent4(m1, m2, m3, m4, m5) {
+  return ((m1 + m2 + m3 + m4 + m5) / 500) * 100;
+}
+console.log("Percentage:", percent4(80, 75, 90, 85, 70) + "%");
+
+const percent5 = (...marks) => (marks.reduce((a, b) => a + b, 0) / 500) * 100;
+console.log("Percentage:", percent5(80, 75, 90, 85, 70) + "%");
+
+//=========================== Q33. FIBONACCI SERIES ===========================
+// (10 terms)
+function fib1() {
+  let a = 0,
+    b = 1,
+    s = "";
+  for (let i = 1; i <= 10; i++) {
+    s += a + " ";
+    let c = a + b;
+    a = b;
+    b = c;
+  }
+  console.log("Fibonacci:", s);
+}
+fib1();
+// (n terms)
+function fib2(n) {
+  let a = 0,
+    b = 1,
+    s = "";
+  for (let i = 1; i <= n; i++) {
+    s += a + " ";
+    let c = a + b;
+    a = b;
+    b = c;
+  }
+  console.log("Fibonacci:", s);
+}
+fib2(10);
+
+function fib3() {
+  let a = 0,
+    b = 1,
+    s = "";
+  for (let i = 1; i <= 10; i++) {
+    s += a + " ";
+    let c = a + b;
+    a = b;
+    b = c;
+  }
+  return s;
+}
+console.log("Fibonacci:", fib3());
+
+function fib4(n) {
+  let a = 0,
+    b = 1,
+    s = "";
+  for (let i = 1; i <= n; i++) {
+    s += a + " ";
+    let c = a + b;
+    a = b;
+    b = c;
+  }
+  return s;
+}
+console.log("Fibonacci:", fib4(10));
+
+const fib5 = (n) => {
+  let arr = [];
+  let a = 0,
+    b = 1;
+  for (let i = 0; i < n; i++) {
+    arr.push(a);
+    [a, b] = [b, a + b];
+  }
+  return arr.join(" ");
+};
+console.log("Fibonacci:", fib5(10));
+
+//=========================== Q34. COUNT VOWELS ===========================
+function vowels1() {
+  let s = "Hello World",
+    c = 0;
+  for (let ch of s.toLowerCase()) {
+    if ("aeiou".includes(ch)) c++;
+  }
+  console.log("Vowels:", c);
+}
+vowels1();
+
+function vowels2(s) {
+  let c = 0;
+  for (let ch of s.toLowerCase()) {
+    if ("aeiou".includes(ch)) c++;
+  }
+  console.log("Vowels:", c);
+}
+vowels2("JavaScript");
+
+function vowels3() {
+  let s = "Hello World",
+    c = 0;
+  for (let ch of s.toLowerCase()) {
+    if ("aeiou".includes(ch)) c++;
+  }
+  return c;
+}
+console.log("Vowels:", vowels3());
+
+function vowels4(s) {
+  let c = 0;
+  for (let ch of s.toLowerCase()) {
+    if ("aeiou".includes(ch)) c++;
+  }
+  return c;
+}
+console.log("Vowels:", vowels4("Programming"));
+
+const vowels5 = (s) => [...s.toLowerCase()].filter((ch) => "aeiou".includes(ch)).length;
+console.log("Vowels:", vowels5("Education"));
+
+//=========================== Q35.   ===========================
+function armstrong1() {
+  let n = 153,
+    t = n,
+    sum = 0,
+    d = String(n).length;
+  while (t > 0) {
+    sum += Math.pow(t % 10, d);
+    t = Math.floor(t / 10);
+  }
+  console.log(n, sum === n ? "is Armstrong" : "is Not Armstrong");
+}
+armstrong1();
+
+function armstrong2(n) {
+  let t = n,
+    sum = 0,
+    d = String(n).length;
+  while (t > 0) {
+    sum += Math.pow(t % 10, d);
+    t = Math.floor(t / 10);
+  }
+  console.log(n, sum === n ? "is Armstrong" : "is Not Armstrong");
+}
+armstrong2(370);
+
+function armstrong3() {
+  let n = 153,
+    t = n,
+    sum = 0,
+    d = String(n).length;
+  while (t > 0) {
+    sum += Math.pow(t % 10, d);
+    t = Math.floor(t / 10);
+  }
+  return sum === n;
+}
+console.log(armstrong3() ? "Armstrong" : "Not Armstrong");
+
+function armstrong4(n) {
+  let t = n,
+    sum = 0,
+    d = String(n).length;
+  while (t > 0) {
+    sum += Math.pow(t % 10, d);
+    t = Math.floor(t / 10);
+  }
+  return sum === n;
+}
+console.log(armstrong4(9474) ? "Armstrong" : "Not Armstrong");
+
+const armstrong5 = (n) => {
+  const digits = String(n).split("");
+  return digits.reduce((s, d) => s + Math.pow(Number(d), digits.length), 0) === n;
+};
+console.log(armstrong5(123) ? "Armstrong" : "Not Armstrong");
+
+//=========================== END - 175 PROGRAMS ===========================

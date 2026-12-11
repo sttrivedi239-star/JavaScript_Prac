@@ -1,0 +1,25 @@
+<script>
+    // (1 to 100)
+function random1() {
+  console.log("Random:", Math.floor(Math.random() * 100) + 1);
+}
+random1();
+// (1 to max)
+function random2(max) {
+  console.log("Random:", Math.floor(Math.random() * max) + 1);
+}
+random2(50);
+
+function random3() {
+  return Math.floor(Math.random() * 100) + 1;
+}
+console.log("Random:", random3());
+// (min to max)
+function random4(min, max) {
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+console.log("Random:", random4(10, 50));
+
+const random5 = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
+console.log("Random:", random5(1, 6));
+</script>

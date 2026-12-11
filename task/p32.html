@@ -1,0 +1,42 @@
+<script>
+    function minArr1() {
+  let arr = [12, 45, 7, 89, 23],
+    min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) min = arr[i];
+  }
+  console.log("Minimum:", min);
+}
+minArr1();
+
+function minArr2(arr) {
+  let min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) min = arr[i];
+  }
+  console.log("Minimum:", min);
+}
+minArr2([12, 45, 7, 89, 23]);
+
+function minArr3() {
+  let arr = [12, 45, 7, 89, 23],
+    min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) min = arr[i];
+  }
+  return min;
+}
+console.log("Minimum:", minArr3());
+
+function minArr4(arr) {
+  let min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) min = arr[i];
+  }
+  return min;
+}
+console.log("Minimum:", minArr4([12, 45, 7, 89, 23]));
+
+const minArr5 = (arr) => Math.min(...arr);
+console.log("Minimum:", minArr5([12, 45, 7, 89, 23]));
+</script>

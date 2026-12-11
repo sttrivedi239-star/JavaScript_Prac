@@ -1,0 +1,42 @@
+<script>
+    function maxArr1() {
+  let arr = [12, 45, 7, 89, 23],
+    max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) max = arr[i];
+  }
+  console.log("Maximum:", max);
+}
+maxArr1();
+
+function maxArr2(arr) {
+  let max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) max = arr[i];
+  }
+  console.log("Maximum:", max);
+}
+maxArr2([12, 45, 7, 89, 23]);
+
+function maxArr3() {
+  let arr = [12, 45, 7, 89, 23],
+    max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) max = arr[i];
+  }
+  return max;
+}
+console.log("Maximum:", maxArr3());
+
+function maxArr4(arr) {
+  let max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) max = arr[i];
+  }
+  return max;
+}
+console.log("Maximum:", maxArr4([12, 45, 7, 89, 23]));
+
+const maxArr5 = (arr) => Math.max(...arr);
+console.log("Maximum:", maxArr5([12, 45, 7, 89, 23]));
+</script>

@@ -1,0 +1,28 @@
+<script>
+    function largest2_1() {
+  let a = 10,
+    b = 20;
+  console.log("Largest:", a > b ? a : b);
+}
+largest2_1();
+
+function largest2_2(a, b) {
+  console.log("Largest:", a > b ? a : b);
+}
+largest2_2(10, 20);
+
+function largest2_3() {
+  let a = 10,
+    b = 20;
+  return a > b ? a : b;
+}
+console.log("Largest:", largest2_3());
+
+function largest2_4(a, b) {
+  return a > b ? a : b;
+}
+console.log("Largest:", largest2_4(10, 20));
+
+const largest2_5 = (a, b) => (a > b ? a : b);
+console.log("Largest:", largest2_5(10, 20));
+</script>

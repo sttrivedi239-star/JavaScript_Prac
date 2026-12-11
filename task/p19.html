@@ -1,0 +1,32 @@
+<script>
+    function sum1() {
+  let s = 0;
+  for (let i = 1; i <= 100; i++) s += i;
+  console.log("Sum:", s);
+}
+sum1();
+// (n = last number)
+function sum2(n) {
+  let s = 0;
+  for (let i = 1; i <= n; i++) s += i;
+  console.log("Sum:", s);
+}
+sum2(100);
+
+function sum3() {
+  let s = 0;
+  for (let i = 1; i <= 100; i++) s += i;
+  return s;
+}
+console.log("Sum:", sum3());
+
+function sum4(n) {
+  let s = 0;
+  for (let i = 1; i <= n; i++) s += i;
+  return s;
+}
+console.log("Sum:", sum4(100));
+
+const sum5 = (n) => (n * (n + 1)) / 2;
+console.log("Sum:", sum5(100));
+</script>

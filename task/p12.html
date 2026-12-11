@@ -1,0 +1,30 @@
+<script>
+    function si1() {
+  let p = 1000,
+    r = 5,
+    t = 2;
+  console.log("Simple Interest:", (p * r * t) / 100);
+}
+si1();
+
+function si2(p, r, t) {
+  console.log("Simple Interest:", (p * r * t) / 100);
+}
+si2(1000, 5, 2);
+
+function si3() {
+  let p = 1000,
+    r = 5,
+    t = 2;
+  return (p * r * t) / 100;
+}
+console.log("Simple Interest:", si3());
+
+function si4(p, r, t) {
+  return (p * r * t) / 100;
+}
+console.log("Simple Interest:", si4(1000, 5, 2));
+
+const si5 = (p, r, t) => (p * r * t) / 100;
+console.log("Simple Interest:", si5(1000, 5, 2));
+</script>

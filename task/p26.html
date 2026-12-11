@@ -1,0 +1,47 @@
+<script>
+    function countDigits1() {
+  let n = 12345,
+    c = 0;
+  while (n > 0) {
+    c++;
+    n = Math.floor(n / 10);
+  }
+  console.log("Digits:", c);
+}
+countDigits1();
+
+function countDigits2(n) {
+  let c = 0;
+  while (n > 0) {
+    c++;
+    n = Math.floor(n / 10);
+  }
+  console.log("Digits:", c);
+}
+countDigits2(12345);
+
+function countDigits3() {
+  let n = 12345,
+    c = 0;
+  while (n > 0) {
+    c++;
+    n = Math.floor(n / 10);
+  }
+  return c;
+}
+console.log("Digits:", countDigits3());
+
+function countDigits4(n) {
+  let c = 0;
+  while (n > 0) {
+    c++;
+    n = Math.floor(n / 10);
+  }
+  return c;
+}
+console.log("Digits:", countDigits4(12345));
+
+const countDigits5 = (n) => String(Math.abs(n)).length;
+console.log("Digits:", countDigits5(12345));
+
+</script>

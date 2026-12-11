@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery</title>
+  <style>
+    .gallery {
+      display: flex;
+    }
+    .small {
+      margin-right: 20px;
+    }
+    .small img {
+      width: 120px;
+      height: 90px;
+      display: block;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .big img {
+      width: 500px;
+      height: 370px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="gallery">
+
+    <div class="small">
+      <img src="sandeep.jpg" onclick="showImage(this)">
+      <img src="aklesh.jpg" onclick="showImage(this)">
+      <img src="suraj.jpg" onclick="showImage(this)">
+      <img src="mt.png" onclick="showImage(this)">
+    </div>
+
+
+    <div class="big">
+      <img id="bigImage" src="mt.png">
+    </div>
+
+  </div>
+
+  <script>
+    function showImage(img) {
+      document.getElementById("bigImage").src = img.src;
+    }
+  </script>
+
+</body>
+</html>

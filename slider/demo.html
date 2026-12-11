@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <script>
+    let timer1;
+    function startTimer(){
+        timer1=setTimeout(function(){alert("Apply delay methid")},7000);
+    }
+    function  stopTimer(){
+        clearTimeout(timer1);
+        alert("Methid apply for clear and Timer Stop");
+    }
+
+   </script>
+</head>
+<body>
+    <center>
+        <h1>Apply Meyhid of js</h1>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="stopTimer()">Stop</button>
+    </center>
+    
+</body>
+</html>

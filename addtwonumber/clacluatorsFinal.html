@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .calculator{
+            width: 250px;
+            margin: 100px;
+            padding: 20px;
+            background: pink;
+            border-radius: 10px;
+        }
+        .operator{
+            background: green;
+        }
+        #display{
+            width: 90%;
+            height: 40px;
+            margin: 5px;
+            font-size: 20px;
+            text-align: right;
+        }
+        button{
+            width: 50px;
+            height: 50px;
+            margin: 4px;
+            font-size: 20px
+            
+        }
+    </style>
+   <script>
+    function add(value){
+        document.getElementById("display").value+=value;
+    }
+    function ClearDisplay(){
+        document.getElementById("display").value="";
+    }
+    function calculator(){
+        let expression=document.getElementById("display").value;
+
+    try{
+
+        if(!/^[0-9+\-*/.()]+$/.test(expression)){
+           throw new Error("invalid input");
+
+        }
+      let result = Function('"use strict"; return (' + expression + ')')();
+        document.getElementById("display").value=Number.isFinite(result)? result:"Error";
+    }
+    catch{
+        document.getElementById("display").value="Error";
+    }
+    }
+
+   </script>
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" id="display" readonly>
+        <br>
+        <button onclick="add('7')">7</button>
+        <button onclick="add('8')">8</button>
+        <button onclick="add('9')">9</button>
+        <button class="operator" onclick="add('/')">/</button>
+        <br>
+        <button onclick="add('4')">4</button>
+        <button onclick="add('5')">5</button>
+        <button onclick="add('6')">6</button>
+        <button class="operator" onclick="add('*')">*</button>
+        <br>
+        <button onclick="add('3')">3</button>
+        <button onclick="add('2')">2</button>
+        <button onclick="add('1')">1</button>  
+        <button class="operator" onclick="add('-')">-</button>
+        <br>
+        <button onclick="add('0')">0</button>   
+        <button onclick="ClearDisplay()">C</button>
+        <button onclick="calculator()">=</button>
+        <button class="operator" onclick="add('+')">+</button>
+
+    </div>
+    
+</body>
+</html>

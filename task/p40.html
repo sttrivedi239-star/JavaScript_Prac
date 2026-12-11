@@ -1,0 +1,42 @@
+<script>
+    function vowels1() {
+  let s = "Hello World",
+    c = 0;
+  for (let ch of s.toLowerCase()) {
+    if ("aeiou".includes(ch)) c++;
+  }
+  console.log("Vowels:", c);
+}
+vowels1();
+
+function vowels2(s) {
+  let c = 0;
+  for (let ch of s.toLowerCase()) {
+    if ("aeiou".includes(ch)) c++;
+  }
+  console.log("Vowels:", c);
+}
+vowels2("JavaScript");
+
+function vowels3() {
+  let s = "Hello World",
+    c = 0;
+  for (let ch of s.toLowerCase()) {
+    if ("aeiou".includes(ch)) c++;
+  }
+  return c;
+}
+console.log("Vowels:", vowels3());
+
+function vowels4(s) {
+  let c = 0;
+  for (let ch of s.toLowerCase()) {
+    if ("aeiou".includes(ch)) c++;
+  }
+  return c;
+}
+console.log("Vowels:", vowels4("Programming"));
+
+const vowels5 = (s) => [...s.toLowerCase()].filter((ch) => "aeiou".includes(ch)).length;
+console.log("Vowels:", vowels5("Education"));
+</script>

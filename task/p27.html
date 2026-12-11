@@ -1,0 +1,49 @@
+<script>
+    function sumDigits1() {
+  let n = 1234,
+    s = 0;
+  while (n > 0) {
+    s += n % 10;
+    n = Math.floor(n / 10);
+  }
+  console.log("Sum of digits:", s);
+}
+sumDigits1();
+
+function sumDigits2(n) {
+  let s = 0;
+  while (n > 0) {
+    s += n % 10;
+    n = Math.floor(n / 10);
+  }
+  console.log("Sum of digits:", s);
+}
+sumDigits2(1234);
+
+function sumDigits3() {
+  let n = 1234,
+    s = 0;
+  while (n > 0) {
+    s += n % 10;
+    n = Math.floor(n / 10);
+  }
+  return s;
+}
+console.log("Sum of digits:", sumDigits3());
+
+function sumDigits4(n) {
+  let s = 0;
+  while (n > 0) {
+    s += n % 10;
+    n = Math.floor(n / 10);
+  }
+  return s;
+}
+console.log("Sum of digits:", sumDigits4(1234));
+
+const sumDigits5 = (n) =>
+  String(n)
+    .split("")
+    .reduce((a, d) => a + Number(d), 0);
+console.log("Sum of digits:", sumDigits5(1234));
+</script>

@@ -1,0 +1,27 @@
+<!-- write a program in js to use of click evnet -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <script>
+           var i=90;
+        function f1(){
+       i=i+30;
+         var im=document.getElementById("img1");
+         im.style="transform:rotate("+i+"deg)";
+         window.setTimeout("fi()",25);
+        }
+
+    </script>
+ </head>
+ <body>
+    <h1 style="text-align: center;">CLICK BUTTON FOR START FAN</h1>
+    <hr>
+    <br><br>
+    <center>
+        <img src="fan5.jpg" height="550px" width="450px" id="img1"/>
+        <br>
+        <input type="button" onclick="f1()" value="START" id="btn" style="background: gray;color: red; font-size: 30px;font-weight: bold;">
+    </center>
+    
+ </body>
+ </html>

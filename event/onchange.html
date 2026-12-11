@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        function demo(){
+            var b=document.getElementById("s1").value;
+            if(b!=""){
+                document.getElementById("d1").style.background=b;
+            }else{
+                alert("Please select any coloar");
+            }
+        }
+    </script>
+</head>
+<body>
+    <center>
+    <h1>Calling of javascript method on onchange using option color</h1>
+    
+    </center>
+    <hr>
+    <center>
+        <select  id="s1" onchange="demo()">
+            <option value="">--Select Coloar--</option>
+            <option >Red</option>
+            <option >lime</option>
+            <option >Blue</option>
+            <option >yellow</option>
+            <option >pink</option>
+            <option >teal</option>
+            <option >gold</option>
+            <option >cyan</option>
+            <option >maroon</option>
+        </select>
+    </center>
+    <div id="d1" style="background: purple;height: 400px;width: 100%;"></div>
+   
+</body>
+</html>

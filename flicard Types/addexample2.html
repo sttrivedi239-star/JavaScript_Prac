@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Table</title>
+    <script>
+        var productdetails = [
+            { pname: "Shampo", pic: "sandeep.jpg", price: 50 },
+            { pname: "Burger", pic: "sandeep.jpg", price: 80 },
+            { pname: "Biscut", pic: "sandeep.jpg", price: 10 },
+            { pname: "shoes", pic: "rty.jpg", price: 2000 }
+        ];
+
+        function f1() {
+            var table = "<table border='1' width='100%' cellpadding='15' bgcolor='cyan' cellspacing='10'>" +
+                        "<tr>" +
+                        "<th>Sr. No.</th>" +
+                        "<th>ProductName</th>" +
+                        "<th>ProductPictures</th>" +
+                        "<th>Productselect</th>" +
+                        "<th>ProductPrice</th>" +
+                        "<th>Total Price</th>" +
+                        "</tr>";
+
+            for (var i = 0; i < productdetails.length; i++) {
+                table += "<tr>" +
+                         "<td>" + (i + 1) + "</td>" +
+                         "<td>" + productdetails[i].pname + "</td>" +
+                         "<td><img src='" + productdetails[i].pic + "' width='60' height='60' alt='" + productdetails[i].pname + "'></td>" +
+                         "<td>" +
+                             "<select onchange='updateTotal(this, " + productdetails[i].price + ", " + i + ")'>" +
+                                 "<option value='0'>0</option>" +
+                                 "<option value='1'>1</option>" +
+                                 "<option value='2'>2</option>" +
+                                 "<option value='3'>3</option>" +
+                                 "<option value='4'>4</option>" +
+                                 "<option value='5'>5</option>" +
+                             "</select>" +
+                         "</td>" +
+                         "<td>" + productdetails[i].price + "</td>" +
+                         "<td id='total_" + i + "'>0</td>" +
+                         "</tr>";
+            }
+
+            table += "</table>";
+            document.getElementById("table-container").innerHTML = table;
+        }
+
+        function updateTotal(selectElement, price, index) {
+            var quantity = parseInt(selectElement.value);
+            var total = quantity * price;
+            document.getElementById("total_" + index).innerText = total;
+        }
+    </script>
+</head>
+<body onload="f1()">
+    <div id="table-container"></div>
+</body>
+</html>

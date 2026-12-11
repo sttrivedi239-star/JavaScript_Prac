@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+</head>
+<body>
+    <center>
+        <h1>Arithmatic Operation using class and object</h1>
+
+    </center>
+    <hr>
+    <script>
+        class claculators{
+            constructor(a,b){
+                this.a=a;
+                this.b=b;
+
+            }
+            addition (){
+                return this.a+this.b;
+            }
+            subst(){
+                return this.a-this.b
+            }
+            multi(){
+                return this.a*this.b
+            }
+            div(){
+                return this.a/this.b
+            }
+            
+        }
+        //user input
+        let num1=Number(prompt("Enter the First numbers"));
+              let num2=Number(prompt("Enter the second numbers"));
+
+              
+              
+              //craete object
+              let ob1=new claculators(num1,num2);
+              document.write("Addition is = "+ob1.addition()+"<br>");
+               document.write("substarct is = "+ob1.subst()+"<br>");
+                document.write("multiply is = "+ob1.multi()+"<br>");
+                 document.write("Division is = "+ob1.div()+"<br>");
+
+    </script>
+    
+</body>
+</html>

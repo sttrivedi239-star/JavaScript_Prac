@@ -1,0 +1,26 @@
+<script>
+    function c2f1() {
+  let c = 37;
+  console.log("Fahrenheit:", (c * 9) / 5 + 32);
+}
+c2f1();
+
+function c2f2(c) {
+  console.log("Fahrenheit:", (c * 9) / 5 + 32);
+}
+c2f2(37);
+
+function c2f3() {
+  let c = 37;
+  return (c * 9) / 5 + 32;
+}
+console.log("Fahrenheit:", c2f3());
+
+function c2f4(c) {
+  return (c * 9) / 5 + 32;
+}
+console.log("Fahrenheit:", c2f4(37));
+
+const c2f5 = (c) => (c * 9) / 5 + 32;
+console.log("Fahrenheit:", c2f5(37));
+</script>

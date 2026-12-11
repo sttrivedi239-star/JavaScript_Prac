@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        p{
+            color: red;
+            font-size: 50px;
+            text-align: center;
+            border: 2px solid green;
+
+        }
+        input{
+            font-size: 20px;
+            color: red;
+            height: 50px;
+            width: 300px;
+
+        }
+    </style>
+   <Script>
+    function demo(){
+       
+      var  a=document.getElementById("txt1").innerText;
+     var   b=document.getElementById("txt2").innerText;
+
+   document.getElementById("txt1").innerText=b;
+   document.getElementById("txt2").innerText=a;
+    }
+
+   </Script>
+</head>
+<body>
+    <p id="txt1">WELCOME TO MECATREDZ TECHNOLOGY</p>
+    <P id="txt2">WELCOME TO LUCKNOW</P>
+    <center>
+    <input type="submit" value="SWAP" onclick="demo()">
+    </center>
+    
+</body>
+</html>

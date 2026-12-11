@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        window.onload=function(){
+            var a,b;
+            a=Number(prompt("Enter the first number"));
+            b=Number(prompt("Enter the secod number"));
+            let op = prompt("Enter operator (+, -, *, /)");
+
+switch(op) {
+
+    case "+":
+        alert(a + b);
+        break;
+
+    case "-":
+        alert(a - b);
+        break;
+
+    case "*":
+        alert(a * b);
+        break;
+
+    case "/":
+        alert(a / b);
+        break;
+
+    default:
+        alert("Invalid Operator");
+}
+            document.getElementById("result").innerHTML="Addition is = "+(op);
+        }
+    </script>
+  
+</head>
+<body>
+    <center>
+        <h1>Use of Onload Events</h1>
+        <hr>
+        <p id="result"></p>
+    </center>
+    
+</body>
+</html>

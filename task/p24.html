@@ -1,0 +1,51 @@
+<script>
+    function palNum1() {
+  let n = 121,
+    t = n,
+    rev = 0;
+  while (t > 0) {
+    rev = rev * 10 + (t % 10);
+    t = Math.floor(t / 10);
+  }
+  console.log(n, rev === n ? "is Palindrome" : "is Not Palindrome");
+}
+palNum1();
+
+function palNum2(n) {
+  let t = n,
+    rev = 0;
+  while (t > 0) {
+    rev = rev * 10 + (t % 10);
+    t = Math.floor(t / 10);
+  }
+  console.log(n, rev === n ? "is Palindrome" : "is Not Palindrome");
+}
+palNum2(123);
+
+function palNum3() {
+  let n = 121,
+    t = n,
+    rev = 0;
+  while (t > 0) {
+    rev = rev * 10 + (t % 10);
+    t = Math.floor(t / 10);
+  }
+  return rev === n;
+}
+console.log(palNum3() ? "Palindrome" : "Not Palindrome");
+
+function palNum4(n) {
+  let t = n,
+    rev = 0;
+  while (t > 0) {
+    rev = rev * 10 + (t % 10);
+    t = Math.floor(t / 10);
+  }
+  return rev === n;
+}
+console.log(palNum4(1331) ? "Palindrome" : "Not Palindrome");
+
+const palNum5 = (n) => String(n) === String(n).split("").reverse().join("");
+console.log(palNum5(454) ? "Palindrome" : "Not Palindrome");
+
+</script>

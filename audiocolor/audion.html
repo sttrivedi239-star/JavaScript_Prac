@@ -1,0 +1,31 @@
+<!-- write a program in js to use of audio tag, play a song with multiplecolor with onload -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <script>
+    function f1(){
+        var str="0123456789ABCDEF";
+        var color="#";
+        for(var i=0; i<6;i++){
+            color=color+str[Math.floor(Math.random()*16)];
+        }
+        return color;
+    }
+    function f2(){
+        document.getElementById("b2").style="background-image:radial-gradient("+f1()+","+f1()+","+f1()+","+f1()+","+f1()+")";
+        window.setTimeout("f2()",10);
+    }
+
+  </script>
+ </head>
+ <body id="b2" onload="f2()">
+    <center>
+        <h1 style="color: black;text-shadow: 5px 5px 5px red; font-size: 25px;">DESIGN AND DEVELOPED BY ER VIPIN KUMAR MAURYA</h1>
+
+        <audio controls>
+            <source src="audio.mp3" type="audio/mp3">
+        </audio>
+    </center>
+    
+ </body>
+ </html>

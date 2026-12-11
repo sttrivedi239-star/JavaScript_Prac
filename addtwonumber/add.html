@@ -1,0 +1,30 @@
+<!-- write a program in js add two number by using getElementById  with input box-->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <script>
+        function add(){
+            var a,b,c;
+            a=parseInt(document.getElementById("t1").value);
+            b=parseInt(document.getElementById("t2").value);
+            c=a+b;
+            document.getElementById("t3").value=c;
+        }
+
+    </script>
+ </head>
+ <body>
+ <center>
+    <div style="padding: 55px; background: gray;color: white; height: 250px;width: 50%;">
+        ENTER THE FIRST number
+        <input type="number" id="t1"><br>
+            ENTER THE SECOND number
+            <input type="number" id="t2"> <br>
+            RESULT <br>
+            <input type="number" id="t3" readonly="true"/><br><br>
+            <button onclick="add()">+</button>
+    </div>
+ </center>
+    
+ </body>
+ </html>

@@ -1,0 +1,28 @@
+<script>
+    function palStr1() {
+  let s = "madam",
+    rev = s.split("").reverse().join("");
+  console.log(s, s === rev ? "is Palindrome" : "is Not Palindrome");
+}
+palStr1();
+
+function palStr2(s) {
+  let rev = s.split("").reverse().join("");
+  console.log(s, s === rev ? "is Palindrome" : "is Not Palindrome");
+}
+palStr2("hello");
+
+function palStr3() {
+  let s = "madam";
+  return s === s.split("").reverse().join("");
+}
+console.log(palStr3() ? "Palindrome" : "Not Palindrome");
+
+function palStr4(s) {
+  return s === s.split("").reverse().join("");
+}
+console.log(palStr4("level") ? "Palindrome" : "Not Palindrome");
+
+const palStr5 = (s) => s === [...s].reverse().join("");
+console.log(palStr5("nitin") ? "Palindrome" : "Not Palindrome");
+</script>

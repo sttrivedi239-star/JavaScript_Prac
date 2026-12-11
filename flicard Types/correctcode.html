@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+
+var productdetails = [
+    {pname:"Shampo", pic:"sandeep.jpg", price:50},
+    {pname:"Burger", pic:"sandeep.jpg", price:80},
+    {pname:"Biscut", pic:"sandeep.jpg", price:10},
+    {pname:"shoes", pic:"sandeep.jpg", price:2000}
+];
+
+var i;
+
+function f1() {
+
+    var table = "<table border='1' width='100%' cellpadding='15' bgcolor='cyan' cellspacing='10'>";
+
+    table += "<tr>";
+    table += "<th>Sr. No.</th>";
+    table += "<th>ProductName</th>";
+    table += "<th>ProductPictures</th>";
+    table += "<th>Productselect</th>";
+    table += "<th>ProductPrice</th>";
+    table += "<th>Total Price</th>";
+    table += "</tr>";
+
+    for(i = 0; i < productdetails.length; i++) {
+
+        table += "<tr>";
+        table += "<td>" + (i+1) + "</td>";
+        table += "<td>" + productdetails[i].pname + "</td>";
+
+        table += "<td><img height='70' width='70' src='" +
+        productdetails[i].pic + "'></td>";
+
+        table += "<td><select id='tp" + (i+1) +
+        "' onchange='f2(this)'>";
+
+        table += "<option value='0'>Select</option>";
+
+        for(var j=1; j<=5; j++) {
+            table += "<option value='" + j + "'>" + j + "</option>";
+        }
+
+        table += "</select></td>";
+
+        table += "<td><span id='s" + (i+1) + "'>" +
+        productdetails[i].price + "</span></td>";
+
+        table += "<td><span id='ts" + (i+1) + "'>0</span></td>";
+
+        table += "</tr>";
+    }
+
+    table += "<tr>";
+    table += "<td colspan='5'><b>Grand Total</b></td>";
+    table += "<td><span id='gtp'>0</span></td>";
+    table += "</tr>";
+
+    table += "</table>";
+
+    document.getElementById("d1").innerHTML = table;
+}
+
+
+function f2(x) {
+
+    var n = x.id;
+    var gt = 0;
+
+    n = n.substr(n.indexOf("p") + 1);
+
+    var pp = document.getElementById("s" + n).innerText;
+
+    var pn = x.value;
+
+    var tprice = parseInt(pp) * parseInt(pn);
+
+    // Code for total price
+    document.getElementById("ts" + n).innerHTML = tprice;
+
+    // Code for Grand Total
+    for(var i=1; i<=productdetails.length; i++) {
+
+        var sum = document.getElementById("ts" + i).innerText;
+
+        gt = gt + parseInt(sum);
+    }
+
+    document.getElementById("gtp").innerText = gt;
+
+}
+
+window.onload = f1;
+
+</script>
+</head>
+
+<body>
+
+    <div id="d1"></div>
+
+</body>
+</html>

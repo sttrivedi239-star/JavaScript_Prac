@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+</head>
+<body>
+      
+<script>
+
+function demo(){
+    let a = document.getElementById("n1").value;
+let b = document.getElementById("n2").value;
+
+
+let op = prompt("Enter operator (+, -, *, /)");
+
+switch(op) {
+
+    case "+":
+        alert(a + b);
+        break;
+
+    case "-":
+        alert(a - b);
+        break;
+
+    case "*":
+        alert(a * b);
+        break;
+
+    case "/":
+        alert(a / b);
+        break;
+
+    default:
+        alert("Invalid Operator");
+}
+}
+</script>
+
+</body>
+<form action="#">
+FirstNumber : <input type="number" id="n1"><br><br>
+SecondNumber : <input type="number" id="n2" ><br><br>
+
+
+</form>
+
+</html>

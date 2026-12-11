@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Country State District</title>
+</head>
+<body>
+
+<center>
+    <h1>Select Country, State and District</h1>
+</center>
+<hr>
+
+<label>Select Country :</label>
+<select id="country" onchange="loadState()">
+    <option value="">Select Country</option>
+    <option value="India">India</option>
+    <option value="USA">USA</option>
+    <option value="Nepal">Nepal</option>
+</select>
+
+<br><br>
+
+<label>Select State :</label>
+<select id="state" onchange="loadDistrict()">
+    <option value="">Select State</option>
+</select>
+
+<br><br>
+
+<label>Select District :</label>
+<select id="district">
+    <option value="">Select District</option>
+</select>
+
+<script>
+
+function loadState() {
+
+    let country = document.getElementById("country").value;
+
+    let states = {
+        India: ["Uttar Pradesh", "Madhya Pradesh", "Bihar", "Delhi"],
+        USA: ["California", "Texas", "Florida"],
+        Nepal: ["Bagmati", "Gandaki", "Lumbini"]
+    };
+
+    let state = document.getElementById("state");
+    let district = document.getElementById("district");
+
+    state.innerHTML = '<option value="">Select State</option>';
+    district.innerHTML = '<option value="">Select District</option>';
+
+    if(states[country]) {
+        states[country].forEach(function(name) {
+            let option = document.createElement("option");
+            option.text = name;
+            option.value = name;
+            state.appendChild(option);
+        });
+    }
+}
+
+function loadDistrict() {
+
+    let state = document.getElementById("state").value;
+
+    let districts = {
+        "Uttar Pradesh": ["Lucknow", "Varanasi", "Kanpur", "Sultanpur"],
+        "Madhya Pradesh": ["Bhopal", "Indore", "Jabalpur", "Gwalior"],
+        "Bihar": ["Patna", "Gaya", "Siwan", "Chapra"],
+        "Delhi": ["New Delhi", "North Delhi", "South Delhi"],
+
+        "California": ["Los Angeles", "San Diego"],
+        "Texas": ["Houston", "Dallas"],
+        "Florida": ["Miami", "Orlando"],
+
+        "Bagmati": ["Kathmandu", "Lalitpur"],
+        "Gandaki": ["Pokhara", "Gorkha"],
+        "Lumbini": ["Butwal", "Rupandehi"]
+    };
+
+    let district = document.getElementById("district");
+
+    district.innerHTML = '<option value="">Select District</option>';
+
+    if(districts[state]) {
+        districts[state].forEach(function(name) {
+            let option = document.createElement("option");
+            option.text = name;
+            option.value = name;
+            district.appendChild(option);
+        });
+    }
+}
+
+</script>
+
+</body>
+</html>

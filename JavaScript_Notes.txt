@@ -1,0 +1,398 @@
+===========JavaScript date:-10/29/2026==============================
+JavaScript:
+-------------------
+javascript is client side programming language .
+-->it is developed by Brendon Eich in year 1995.
+==>its old name of mocha
+==>if you having knowledge of any programming like as c, c++,c# then you can easily
+
+---------------------------------
+javascript is always write into script tag within html file.
+	syntax of javascript:-
+	<script>
+	.
+	.
+	.write a javascript code
+	.
+	.
+	.
+	</script>
+	like of js file syntax:
+	<script src="like of javascript file"></script>
+
+-------------------------
+example:
+<html>
+<head>
+<script>
+.
+.
+.write javascript code
+.
+.
+</script>
+</head>
+<body>
+</body>
+</html>
+
+--------------------------------------------------------
+==>js have no data type . if you want declared any variable then we used (var) keyword.
+
+var a;
+a=10;
+a='r'
+a="Amit"
+int a;
+
+----------------------------------
+javascript is a single line comment
+//write a comment line
+
+Multi line comment:
+<script>
+/*
+.
+.
+.
+.
+*/
+</script>
+
+---------------------------------
+javascript input and output method:
+1-input method:
+prompt(): it is always input the value of  string type if user want to input int,float etc. value then we can convert
+
+syntax of prompt method:
+
+	var a=prompt(".....");
+	
+2-confirm():-
+	confirm() method is also a input method is return the value of bollean type(true/false).
+
+	var varName=confirm("conirmation message");
+	
+	
+Output:	
+-----------------------------------------------
+1-alert(): it is used to display message into alert window.
+2-write() : it can not call directly it is call with of document object.
+
+syntax of write():-
+	document.write("....")
+	
+syntax of alert():
+alert(".....")
+
+example: alert("welcome to lucknow")
+
+====================================03/11/2026===============
+data type conversion: data type conversion in js if you want to convert string value into another type of value then we used as following method.
+----------------------
+example:-
+parseInt(stringValue),parseFloat(StringValue),parseDouble(strinValue)...etc;
+use method for conversion:
+1-number()- convrt into number
+2-string()- conversion into number
+4-parseInt()-convert into integer
+5-parseFloat()-conversion into decimal number
+6-toString()- convert into string
+
+Example of string values:-
+let a=100;
+let b=string(a)
+alert(b)
+alert("Print of value in string type "+b)
+
+Example of integer:-
+
+let a="144.45"
+let b=parseInt(a);
+alert("value print to integer DataType "+b)
+
+=========================
+conditional statement:-
+
+3-ladder if or if-else if:-
+switch statement:-
+
+=============================13/11/2026 offline class suraj sir===============================================
+
+Looping:- it is execute behalf of condition again and again.
+
+Types of Loops.
+
+1-for
+2-while
+3do-while
+
+initialization,condition,incrementand decremnt
+-------------------------------------------------
+v.importnat
+
+getElementById():-it is used to hold the id of html control and and return the object of that control element.
+it is used to get the element by using id.
+
+	syntax:;-
+		getElementById("IdName");
+		
+  ex:-getElementById("a1");
+  <html>
+  <body id=a1>
+  </body>
+  </html>
+  
+ Event in js:-
+ there are some event in js.
+ 1-onclick()
+ 2-onload()
+ 3-onchange()
+ 4-onmouseover()
+ 5-onmouseout()...etc
+ 
+ Function():-function is the block of code ,that perform particular task.
+ //if you have function and need code multiple time then all code not used need only fuction name
+ 
+ //if you want to create any fuction by user.
+ 
+ syntax:-
+	function fuctionname(){
+	//block of code
+	
+	}
+	
+	ex:-
+	fuction f2(){
+	//block of code
+	}
+	
+Array:-
+array is the collection of similar data type in c programming. but in javascript no data type show we can say that array is the collection of similar or desimilar data type.
+
+syntax of array:-
+1-var Arrayname=[value1,value2...valuen];
+
+ex:-
+	var color=["orange","red","blue"];
+	
+2-var arrayname=new Arrayname(size);
+
+	ex:-
+		var num=new num(5);
+		num[o]="amit";
+		num[1]="123"
+		num[2]="89"; 
+	//note:- if you want need find any length of array then we  use length property...
+
+random()
+floor() me diffrence kya hai
+
+==============================================14/11/2026 suraj sir===============================================
+ 
+task1:-write a program in  js to craete 10 program in simple method
+
+write a program in js   to create if,if else ,else if,nested if, nested if else,switch minminm 5 program
+	3-using looping for while and do while minminm 3 program 
+	4-write a program in js to use of on click function one program
+	5-in js onload method one program   completed by vipin kumar maurya 
+	
+==========================================16/11/2026 sandeep sir class=========================================================
+
+	
+=======================================17/11/2026=============================================================
+======================================18/11/2026==============================================================
+======================================19/11/2026==============================================================
+=========================================20/11/2026===========================================================
+
+
+Dom:stnad for Document object model;
+Bom : stnad for Browser object model.
+
+Dom:- use for javascript html tag to access and modify.
+==>html content to change the content 
+==>css to change the style css
+==>clcik the button  and calling of action
+==>main use enter the input and show of webpage.
+
+Important Document Object Model(DOM):-
+-----------------
+use for method
+1-getElementById() (select element id)
+
+2-getElementByClass() (select the class)
+3-getElementByTagName()   (select the tag)
+
+4-querySelector()      (first  matching select element)
+5-querySelectorAll()  (all matching select element)
+6-createElement()     (create a new element)
+7-appendChild()     (new element add)
+8-remove()     (element delete)
+
+============================================24/11/2026=====================================
+task:=photo click 
+
+=========================26/11/2026================================
+BOM:stand for browser object model.
+==>BOM is a javascript to intract with the browser window and control.
+
+browser related fatures.
+==>get browser information
+=>open the new browser window.
+==>display alert and confirmation boxes
+==>get the current url.
+==>control browser histroy
+==>get screen information.
+
+Main BOM object:-
+1-Location (url information)
+2-histroy (browser histroy)
+3-Navigation (Browser details)
+4-screen (screen information)
+5- Document (html layout page)
+
+BOM Method:-
+1-window object method
+ 
+=> alert()
+ =>prompt()
+ =>confirm()
+ =>setTimeout()   execute code after delay
+ =>clearTimeout()   stope timeout
+ =>prin()
+ =>open()  etc...
+ 
+ =======================================27/11/2026 ============================================
+ ==================================================02/12/2026====================================
+ object and class in javascript:-
+ 
+ object:- object is a collection of property and methods. 
+ 
+	var objectName={Name:"-------",Address:"----"}
+	
+-------------------------------------
+Demo: function(
+{
+alert("my details is : "+this.name)
+}
+
+-------------------------
+properties=Data(Name,Age,Salary, City, Address)
+
+Methods=Function(.........,......,..........)
+
+---------------------------------------------
+class:-class is a blueprint used to create objects.
+
+class:class is a blueprint used to create objects.
+
+example:-
+class className{
+Constructors(Name, Age, Address,City)
+.
+.
+.
+.//block of code
+} 
+
+============================================
+==============================================03/12/2026======================================
+function:-function is a block of code design to perfrom specific task.e can create a function once and call it multiple times.
+
+==>function is used to perform a particular task with out writing the same code again and again.
+
+-----------------------------
+types of function in javascript:-
+
+1-Build in function
+2-UDF
+
+1-Build in function:- Build in function already provided by javascript.
+
+example:-
+1-alert()
+2-prompt()
+3-parseInt()  etc...
+
+2-User defined function:-Udf is a function created by a programmer to perform a specfic task, it help resuse code without  writing same code again and again.
+
+syntax:-
+function functionName(){
+.
+.
+.//block of code..
+.
+.
+}
+
+//calling a function:-
+functionName();
+
+types of user defined fuction:-
+1-function without parameaters and without return values
+2-function with parameaters and without return types
+3-function without parameaters and with return value
+4-function with parameaters and with return value
+
+--------------------------------------------------
+1-function without parameaters and without return value:-
+fuction that does not accept any parameaters and does not return  any value.
+
+syntax:- function functionName(){
+.
+.
+.
+.//block of code
+.
+}
+//calling a function
+functionName()
+
+-------------------------------------
+2-function with parameaters and without return value:-
+function that accept parameaters and without return value
+
+syntax:-
+
+function functionName(parameaters1,parameaters1,parameaters3){
+.
+.//block of code
+.
+}
+//calling a function
+
+function functionName(argument1,argument2)
+
+------------------------------------------------
+3-function without parameaters and with return value:-
+function not accept any parameater but return a value using the return keyword
+
+syntax:-
+function functionName()
+{
+.
+.
+.//block of code'
+'
+return value;
+}
+var variableame=functionName();
+
+--------------------------------------------------
+4-function with parameater and with return value:-
+function accept parameater and also return a value using the return keyword
+
+syntax:-
+function fuctionname(parameater1,parameater2){
+.
+.
+.//block of code 
+.
+.
+return value;
+}
+variableame=fuctionname(argument1,argument2);
+
+============================
+oops
+

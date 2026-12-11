@@ -1,0 +1,46 @@
+<script>
+    function revNum1() {
+  let n = 1234,
+    rev = 0;
+  while (n > 0) {
+    rev = rev * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  console.log("Reverse:", rev);
+}
+revNum1();
+
+function revNum2(n) {
+  let rev = 0;
+  while (n > 0) {
+    rev = rev * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  console.log("Reverse:", rev);
+}
+revNum2(1234);
+
+function revNum3() {
+  let n = 1234,
+    rev = 0;
+  while (n > 0) {
+    rev = rev * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  return rev;
+}
+console.log("Reverse:", revNum3());
+
+function revNum4(n) {
+  let rev = 0;
+  while (n > 0) {
+    rev = rev * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  return rev;
+}
+console.log("Reverse:", revNum4(1234));
+
+const revNum5 = (n) => Number(String(n).split("").reverse().join(""));
+console.log("Reverse:", revNum5(1234));
+</script>
